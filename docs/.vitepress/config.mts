@@ -2,6 +2,7 @@ import { defineConfig } from 'vitepress'
 import { categories } from '../data/categories'
 
 export default defineConfig({
+  base: process.env.SITE_BASE || '/',
   lang: 'zh-CN',
   title: 'mirrorke',
   description: 'mirrorke - 国内镜像源聚合导航：系统源、语言包源、Git 镜像、容器镜像与软件下载，附使用教程',

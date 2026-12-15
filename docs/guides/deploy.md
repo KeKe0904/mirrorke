@@ -61,6 +61,8 @@ export default defineConfig({
 
 使用独立域名或免费域名根路径时保持默认 `base: '/'` 即可。
 
+本站配置也支持通过环境变量 `SITE_BASE` 覆盖，例如 GitHub Actions 中传入 `SITE_BASE=/mirrorke/`。
+
 ## 五、其他部署方式
 
 - **GitHub Pages**：配合 GitHub Actions 构建并发布 `docs/.vitepress/dist`
