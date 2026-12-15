@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "site-tuna",
+    "category": "site",
+    "name": "清华大学开源软件镜像站 (TUNA)",
+    "org": "清华大学",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/",
+    "tags": [
+      "综合",
+      "高校",
+      "推荐"
+    ],
+    "description": "国内使用最广的高校镜像站之一，覆盖 Ubuntu、Arch、PyPI、npm、Docker 等数百个仓库，同步频率高。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-ustc",
+    "category": "site",
+    "name": "中国科学技术大学开源软件镜像站 (USTC)",
+    "org": "中国科学技术大学",
+    "url": "https://mirrors.ustc.edu.cn/",
+    "tags": [
+      "综合",
+      "高校",
+      "稳定"
+    ],
+    "description": "老牌高校镜像站，提供 Debian、Arch、Homebrew、Cargo、PyPI 等常用源，支持 rsync 与 https。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-aliyun",
+    "category": "site",
+    "name": "阿里云开源镜像站",
+    "org": "阿里云",
+    "url": "https://developer.aliyun.com/mirror/",
+    "tags": [
+      "综合",
+      "云厂商",
+      "推荐"
+    ],
+    "description": "阿里云提供的镜像站，含 Ubuntu、CentOS、PyPI、npm、Maven、Docker 等，国内节点访问速度快。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-huawei",
+    "category": "site",
+    "name": "华为云开源镜像站",
+    "org": "华为云",
+    "url": "https://mirrors.huaweicloud.com/",
+    "tags": [
+      "综合",
+      "云厂商"
+    ],
+    "description": "华为云镜像站，覆盖主流 Linux 发行版、语言包源与常用开源软件下载。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-tencent",
+    "category": "site",
+    "name": "腾讯云软件源",
+    "org": "腾讯云",
+    "url": "https://mirrors.cloud.tencent.com/",
+    "tags": [
+      "综合",
+      "云厂商"
+    ],
+    "description": "腾讯云提供的镜像源，含 npm、Maven、PyPI、Android SDK、Apache 等。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-bfsu",
+    "category": "site",
+    "name": "北京外国语大学开源软件镜像站 (BFSU)",
+    "org": "北京外国语大学",
+    "url": "https://mirrors.bfsu.edu.cn/",
+    "tags": [
+      "综合",
+      "高校"
+    ],
+    "description": "TUNA 系的镜像站，由北外提供，内容与同步策略与清华源接近。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-nju",
+    "category": "site",
+    "name": "南京大学开源镜像站",
+    "org": "南京大学",
+    "url": "https://mirrors.nju.edu.cn/",
+    "tags": [
+      "综合",
+      "高校"
+    ],
+    "description": "南京大学提供的综合镜像站，覆盖常见 Linux 发行版与语言包源。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-sjtu",
+    "category": "site",
+    "name": "上海交通大学软件镜像站",
+    "org": "上海交通大学",
+    "url": "https://mirror.sjtu.edu.cn/",
+    "tags": [
+      "综合",
+      "高校"
+    ],
+    "description": "上海交大镜像站，提供 Linux 发行版、Docker、Dart/Flutter 等镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-zju",
+    "category": "site",
+    "name": "浙江大学开源镜像站",
+    "org": "浙江大学",
+    "url": "https://mirrors.zju.edu.cn/",
+    "tags": [
+      "综合",
+      "高校"
+    ],
+    "description": "浙大镜像站，提供常用 Linux 发行版与语言包源镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-sustech",
+    "category": "site",
+    "name": "南方科技大学开源镜像站",
+    "org": "南方科技大学",
+    "url": "https://mirrors.sustech.edu.cn/",
+    "tags": [
+      "综合",
+      "高校"
+    ],
+    "description": "南科大镜像站，提供系统源、语言包源与容器镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-163",
+    "category": "site",
+    "name": "网易开源镜像站",
+    "org": "网易",
+    "url": "https://mirrors.163.com/",
+    "tags": [
+      "综合",
+      "企业"
+    ],
+    "description": "网易老牌开源镜像站，含 Debian、Ubuntu、CentOS、PyPI 等镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-njtech",
+    "category": "site",
+    "name": "南京工业大学开源镜像站",
+    "org": "南京工业大学",
+    "url": "https://mirrors.njtech.edu.cn/",
+    "tags": [
+      "综合",
+      "高校"
+    ],
+    "description": "南京工业大学镜像站，提供主流发行版与语言包镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "site-cqu",
+    "category": "site",
+    "name": "重庆大学开源软件镜像站",
+    "org": "重庆大学",
+    "url": "https://mirrors.cqu.edu.cn/",
+    "tags": [
+      "综合",
+      "高校"
+    ],
+    "description": "重庆大学镜像站，覆盖常用 Linux 源与开源软件。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "os-ubuntu-tuna",
+    "category": "os",
+    "name": "Ubuntu 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu/",
+    "tags": [
+      "Ubuntu",
+      "apt",
+      "推荐"
+    ],
+    "description": "Ubuntu 官方软件仓库的清华镜像，支持 https。",
+    "usage": [
+      {
+        "title": "替换 Ubuntu 默认源（先备份）",
+        "lang": "bash",
+        "code": "sudo cp /etc/apt/sources.list /etc/apt/sources.list.bak\nsudo sed -i 's|http://.*archive.ubuntu.com/ubuntu|https://mirrors.tuna.tsinghua.edu.cn/ubuntu|g; s|http://security.ubuntu.com/ubuntu|https://mirrors.tuna.tsinghua.edu.cn/ubuntu|g' /etc/apt/sources.list\nsudo apt update"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "os-debian-ustc",
+    "category": "os",
+    "name": "Debian 中科大源",
+    "org": "中国科学技术大学",
+    "url": "https://mirrors.ustc.edu.cn/debian/",
+    "tags": [
+      "Debian",
+      "apt"
+    ],
+    "description": "Debian 官方仓库的中科大镜像。",
+    "usage": [
+      {
+        "title": "写入 sources.list",
+        "lang": "bash",
+        "code": "sudo tee /etc/apt/sources.list >/dev/null <<'EOF'\ndeb https://mirrors.ustc.edu.cn/debian bookworm main contrib non-free non-free-firmware\ndeb https://mirrors.ustc.edu.cn/debian bookworm-updates main contrib non-free non-free-firmware\ndeb https://mirrors.ustc.edu.cn/debian-security bookworm-security main contrib non-free non-free-firmware\nEOF\nsudo apt update"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "os-centos-aliyun",
+    "category": "os",
+    "name": "CentOS / RHEL 系阿里云源",
+    "org": "阿里云",
+    "url": "https://mirrors.aliyun.com/centos/",
+    "tags": [
+      "CentOS",
+      "yum",
+      "dnf"
+    ],
+    "description": "CentOS 及 RHEL 系发行版的阿里云镜像，含 repo 配置文件。",
+    "usage": [
+      {
+        "title": "更换 CentOS 7 基础源",
+        "lang": "bash",
+        "code": "sudo mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.bak\nsudo curl -o /etc/yum.repos.d/CentOS-Base.repo https://mirrors.aliyun.com/repo/Centos-7.repo\nsudo yum clean all && sudo yum makecache"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "os-rocky-tuna",
+    "category": "os",
+    "name": "Rocky Linux 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/",
+    "tags": [
+      "Rocky Linux",
+      "dnf"
+    ],
+    "description": "Rocky Linux 官方仓库的清华镜像，RHEL 的社区替代发行版。",
+    "usage": [
+      {
+        "title": "替换 Rocky Linux 源",
+        "lang": "bash",
+        "code": "sudo sed -i 's|^mirrorlist=|#mirrorlist=|g; s|^#baseurl=http://dl.rockylinux.org/$contentdir|baseurl=https://mirrors.tuna.tsinghua.edu.cn/rocky|g' /etc/yum.repos.d/Rocky-*.repo\nsudo dnf makecache"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "os-arch-tuna",
+    "category": "os",
+    "name": "Arch Linux 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/archlinux/",
+    "tags": [
+      "Arch",
+      "pacman",
+      "推荐"
+    ],
+    "description": "Arch Linux 官方仓库的清华镜像。",
+    "usage": [
+      {
+        "title": "写入 pacman mirrorlist",
+        "lang": "bash",
+        "code": "sudo tee /etc/pacman.d/mirrorlist >/dev/null <<'EOF'\nServer = https://mirrors.tuna.tsinghua.edu.cn/archlinux/$repo/os/$arch\nEOF\nsudo pacman -Syy"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "os-alpine-tuna",
+    "category": "os",
+    "name": "Alpine Linux 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/",
+    "tags": [
+      "Alpine",
+      "apk",
+      "Docker"
+    ],
+    "description": "Alpine 软件包的清华镜像，常用于容器内换源加速 apk。",
+    "usage": [
+      {
+        "title": "替换 Alpine 源",
+        "lang": "bash",
+        "code": "sed -i 's|dl-cdn.alpinelinux.org|mirrors.tuna.tsinghua.edu.cn|g' /etc/apk/repositories\napk update"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "os-homebrew-tuna",
+    "category": "os",
+    "name": "Homebrew bottles 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles/",
+    "tags": [
+      "macOS",
+      "Homebrew"
+    ],
+    "description": "macOS Homebrew 二进制包（bottles）的清华镜像。",
+    "usage": [
+      {
+        "title": "临时启用（写入 ~/.zshrc 可永久生效）",
+        "lang": "bash",
+        "code": "export HOMEBREW_API_DOMAIN=\"https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles/api\"\nexport HOMEBREW_BOTTLE_DOMAIN=\"https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles\"\nexport HOMEBREW_BREW_GIT_REMOTE=\"https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/brew.git\"\nexport HOMEBREW_CORE_GIT_REMOTE=\"https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/homebrew-core.git\""
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "os-kali-tuna",
+    "category": "os",
+    "name": "Kali Linux 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/kali/",
+    "tags": [
+      "Kali",
+      "apt"
+    ],
+    "description": "Kali Linux 官方仓库的清华镜像。",
+    "usage": [
+      {
+        "title": "替换 Kali sources.list",
+        "lang": "bash",
+        "code": "sudo tee /etc/apt/sources.list >/dev/null <<'EOF'\ndeb https://mirrors.tuna.tsinghua.edu.cn/kali kali-rolling main contrib non-free non-free-firmware\nEOF\nsudo apt update"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "os-termux-tuna",
+    "category": "os",
+    "name": "Termux 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/termux/",
+    "tags": [
+      "Android",
+      "Termux",
+      "apt"
+    ],
+    "description": "Android Termux 软件包的清华镜像。",
+    "usage": [
+      {
+        "title": "更换 Termux 源（也可用 termux-change-repo 交互选择）",
+        "lang": "bash",
+        "code": "sed -i 's|packages.termux.dev|mirrors.tuna.tsinghua.edu.cn/termux|g' $PREFIX/etc/apt/sources.list\npkg update"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "os-opensuse-tuna",
+    "category": "os",
+    "name": "openSUSE 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/",
+    "tags": [
+      "openSUSE",
+      "zypper"
+    ],
+    "description": "openSUSE 仓库的清华镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-pypi-tuna",
+    "category": "lang",
+    "name": "PyPI 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://pypi.tuna.tsinghua.edu.cn/simple",
+    "tags": [
+      "Python",
+      "pip",
+      "推荐"
+    ],
+    "description": "Python 官方包仓库 PyPI 的清华镜像，pip 最常用的国内源。",
+    "usage": [
+      {
+        "title": "pip 全局配置",
+        "lang": "bash",
+        "code": "pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-pypi-aliyun",
+    "category": "lang",
+    "name": "PyPI 阿里云源",
+    "org": "阿里云",
+    "url": "https://mirrors.aliyun.com/pypi/simple/",
+    "tags": [
+      "Python",
+      "pip"
+    ],
+    "description": "阿里云提供的 PyPI 镜像。",
+    "usage": [
+      {
+        "title": "pip 全局配置",
+        "lang": "bash",
+        "code": "pip config set global.index-url https://mirrors.aliyun.com/pypi/simple/"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-npm-npmmirror",
+    "category": "lang",
+    "name": "npmmirror (原淘宝 npm 镜像)",
+    "org": "阿里巴巴 / CNPM",
+    "url": "https://registry.npmmirror.com/",
+    "tags": [
+      "Node.js",
+      "npm",
+      "pnpm",
+      "yarn",
+      "推荐"
+    ],
+    "description": "国内最常用的 npm registry 镜像，支持 npm / yarn / pnpm。",
+    "usage": [
+      {
+        "title": "npm / pnpm 换源",
+        "lang": "bash",
+        "code": "npm config set registry https://registry.npmmirror.com\npnpm config set registry https://registry.npmmirror.com"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-npm-tencent",
+    "category": "lang",
+    "name": "npm 腾讯云源",
+    "org": "腾讯云",
+    "url": "https://mirrors.cloud.tencent.com/npm/",
+    "tags": [
+      "Node.js",
+      "npm"
+    ],
+    "description": "腾讯云提供的 npm registry 镜像。",
+    "usage": [
+      {
+        "title": "npm 换源",
+        "lang": "bash",
+        "code": "npm config set registry https://mirrors.cloud.tencent.com/npm/"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-maven-aliyun",
+    "category": "lang",
+    "name": "Maven 阿里云源",
+    "org": "阿里云",
+    "url": "https://maven.aliyun.com/repository/public",
+    "tags": [
+      "Java",
+      "Maven",
+      "Gradle",
+      "推荐"
+    ],
+    "description": "阿里云 Maven 仓库，聚合了 central、jcenter 等常用仓库，下载依赖速度快。",
+    "usage": [
+      {
+        "title": "settings.xml 中添加 mirror",
+        "lang": "xml",
+        "code": "<mirror>\n  <id>aliyunmaven</id>\n  <mirrorOf>*</mirrorOf>\n  <name>aliyun maven</name>\n  <url>https://maven.aliyun.com/repository/public</url>\n</mirror>"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-maven-huawei",
+    "category": "lang",
+    "name": "Maven 华为云源",
+    "org": "华为云",
+    "url": "https://repo.huaweicloud.com/repository/maven/",
+    "tags": [
+      "Java",
+      "Maven",
+      "Gradle"
+    ],
+    "description": "华为云提供的 Maven 仓库镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-goproxy-cn",
+    "category": "lang",
+    "name": "goproxy.cn",
+    "org": "七牛云",
+    "url": "https://goproxy.cn/",
+    "tags": [
+      "Go",
+      "GOPROXY",
+      "推荐"
+    ],
+    "description": "Go 模块代理，七牛云运营，国内拉取 Go 依赖的首选。",
+    "usage": [
+      {
+        "title": "配置 GOPROXY",
+        "lang": "bash",
+        "code": "go env -w GOPROXY=https://goproxy.cn,direct"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-goproxy-aliyun",
+    "category": "lang",
+    "name": "Go 模块代理阿里云源",
+    "org": "阿里云",
+    "url": "https://mirrors.aliyun.com/goproxy/",
+    "tags": [
+      "Go",
+      "GOPROXY"
+    ],
+    "description": "阿里云提供的 Go 模块代理。",
+    "usage": [
+      {
+        "title": "配置 GOPROXY",
+        "lang": "bash",
+        "code": "go env -w GOPROXY=https://mirrors.aliyun.com/goproxy/,direct"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-cargo-tuna",
+    "category": "lang",
+    "name": "crates.io 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/crates.io-index/",
+    "tags": [
+      "Rust",
+      "Cargo",
+      "推荐"
+    ],
+    "description": "Rust 官方 crate 仓库的清华镜像（sparse 协议）。",
+    "usage": [
+      {
+        "title": "~/.cargo/config.toml",
+        "lang": "toml",
+        "code": "[source.crates-io]\nreplace-with = 'tuna'\n\n[source.tuna]\nregistry = \"sparse+https://mirrors.tuna.tsinghua.edu.cn/crates.io-index/\""
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-cargo-ustc",
+    "category": "lang",
+    "name": "crates.io 中科大源",
+    "org": "中国科学技术大学",
+    "url": "https://mirrors.ustc.edu.cn/crates.io-index/",
+    "tags": [
+      "Rust",
+      "Cargo"
+    ],
+    "description": "Rust crate 仓库的中科大镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-composer-aliyun",
+    "category": "lang",
+    "name": "Composer 阿里云源",
+    "org": "阿里云",
+    "url": "https://mirrors.aliyun.com/composer/",
+    "tags": [
+      "PHP",
+      "Composer"
+    ],
+    "description": "PHP Packagist 的阿里云镜像。",
+    "usage": [
+      {
+        "title": "全局配置",
+        "lang": "bash",
+        "code": "composer config -g repo.packagist composer https://mirrors.aliyun.com/composer/"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-rubygems-tuna",
+    "category": "lang",
+    "name": "RubyGems 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/rubygems/",
+    "tags": [
+      "Ruby",
+      "gem"
+    ],
+    "description": "RubyGems 官方仓库的清华镜像。",
+    "usage": [
+      {
+        "title": "替换 gem 源",
+        "lang": "bash",
+        "code": "gem sources --add https://mirrors.tuna.tsinghua.edu.cn/rubygems/ --remove https://rubygems.org/"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-nuget-huawei",
+    "category": "lang",
+    "name": "NuGet 华为云源",
+    "org": "华为云",
+    "url": "https://repo.huaweicloud.com/repository/nuget/v3/index.json",
+    "tags": [
+      ".NET",
+      "NuGet"
+    ],
+    "description": "NuGet 官方仓库的华为云镜像。",
+    "usage": [
+      {
+        "title": "添加 NuGet 源",
+        "lang": "bash",
+        "code": "dotnet nuget add source https://repo.huaweicloud.com/repository/nuget/v3/index.json -n huawei"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-conda-tuna",
+    "category": "lang",
+    "name": "Anaconda 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/anaconda/",
+    "tags": [
+      "Python",
+      "Conda"
+    ],
+    "description": "Anaconda 仓库的清华镜像，提供 pkgs、conda-forge 等频道。",
+    "usage": [
+      {
+        "title": "~/.condarc",
+        "lang": "yaml",
+        "code": "channels:\n  - defaults\nshow_channel_urls: true\ndefault_channels:\n  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main\n  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/r\ncustom_channels:\n  conda-forge: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-pub-flutter-cn",
+    "category": "lang",
+    "name": "Dart / Flutter 官方中国镜像",
+    "org": "Flutter China",
+    "url": "https://pub.flutter-io.cn/",
+    "tags": [
+      "Dart",
+      "Flutter",
+      "pub"
+    ],
+    "description": "Flutter 官方为中国大陆提供的 pub 与存储镜像。",
+    "usage": [
+      {
+        "title": "环境变量",
+        "lang": "bash",
+        "code": "export PUB_HOSTED_URL=https://pub.flutter-io.cn\nexport FLUTTER_STORAGE_BASE_URL=https://storage.flutter-io.cn"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "lang-cran-tuna",
+    "category": "lang",
+    "name": "CRAN 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/CRAN/",
+    "tags": [
+      "R",
+      "CRAN"
+    ],
+    "description": "R 语言官方包仓库 CRAN 的清华镜像。",
+    "usage": [
+      {
+        "title": "R 内置设置",
+        "lang": "r",
+        "code": "options(repos = c(CRAN = \"https://mirrors.tuna.tsinghua.edu.cn/CRAN/\"))"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "vcs-git-tuna",
+    "category": "vcs",
+    "name": "清华大学 Git 镜像",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/git/",
+    "tags": [
+      "Git",
+      "开源仓库",
+      "推荐"
+    ],
+    "description": "Linux 内核、Git、Homebrew 等大型开源项目的 Git 仓库镜像，支持 https 克隆。",
+    "usage": [
+      {
+        "title": "克隆示例",
+        "lang": "bash",
+        "code": "git clone https://mirrors.tuna.tsinghua.edu.cn/git/git.git"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "vcs-git-ustc",
+    "category": "vcs",
+    "name": "中科大 Git 镜像",
+    "org": "中国科学技术大学",
+    "url": "https://mirrors.ustc.edu.cn/git/",
+    "tags": [
+      "Git",
+      "开源仓库"
+    ],
+    "description": "中科大提供的 Git 仓库镜像，包含常用开源项目源码。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "vcs-gitee",
+    "category": "vcs",
+    "name": "Gitee 码云",
+    "org": "开源中国",
+    "url": "https://gitee.com/",
+    "tags": [
+      "代码托管",
+      "Git",
+      "GitHub 导入"
+    ],
+    "description": "国内代码托管平台，支持从 GitHub 导入仓库并手动/自动同步，可作为 GitHub 仓库的国内访问入口。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "vcs-gitcode",
+    "category": "vcs",
+    "name": "GitCode",
+    "org": "CSDN",
+    "url": "https://gitcode.com/",
+    "tags": [
+      "代码托管",
+      "Git",
+      "GitHub 导入"
+    ],
+    "description": "CSDN 旗下代码托管平台，支持导入 GitHub 仓库并提供国内访问加速。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "vcs-codeup",
+    "category": "vcs",
+    "name": "阿里云效 Codeup",
+    "org": "阿里云",
+    "url": "https://codeup.aliyun.com/",
+    "tags": [
+      "代码托管",
+      "Git",
+      "企业"
+    ],
+    "description": "阿里云提供的代码托管服务，支持仓库导入与国内高速访问。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "vcs-ghproxy-note",
+    "category": "vcs",
+    "name": "GitHub 加速代理（社区项目）",
+    "org": "社区维护",
+    "url": "https://github.com/hunshcn/gh-proxy",
+    "tags": [
+      "GitHub 加速",
+      "第三方",
+      "注意"
+    ],
+    "description": "一类通过反向代理加速 GitHub 克隆与 Release 下载的开源项目，可自建部署。公共代理域名变动频繁，使用前请自行确认可用性。",
+    "note": "公共加速代理非官方服务，稳定性和隐私需自行评估；重要项目建议自建或使用 Gitee / GitCode 导入。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "container-acr",
+    "category": "container",
+    "name": "阿里云容器镜像加速器 (ACR)",
+    "org": "阿里云",
+    "url": "https://cr.console.aliyun.com/",
+    "tags": [
+      "Docker",
+      "加速器",
+      "推荐"
+    ],
+    "description": "阿里云容器镜像服务个人版提供专属加速地址，登录控制台即可获取，配置到 Docker daemon.json。",
+    "usage": [
+      {
+        "title": "/etc/docker/daemon.json",
+        "lang": "json",
+        "code": "{\n  \"registry-mirrors\": [\n    \"https://<你的专属前缀>.mirror.aliyuncs.com\"\n  ]\n}"
+      },
+      {
+        "title": "配置后重启 Docker",
+        "lang": "bash",
+        "code": "sudo systemctl daemon-reload\nsudo systemctl restart docker"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "container-tcr",
+    "category": "container",
+    "name": "腾讯云容器镜像服务 (TCR)",
+    "org": "腾讯云",
+    "url": "https://console.cloud.tencent.com/tcr",
+    "tags": [
+      "Docker",
+      "镜像仓库"
+    ],
+    "description": "腾讯云容器镜像服务，提供镜像仓库与个人版加速能力。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "container-swr",
+    "category": "container",
+    "name": "华为云容器镜像服务 (SWR)",
+    "org": "华为云",
+    "url": "https://console.huaweicloud.com/swr/",
+    "tags": [
+      "Docker",
+      "镜像仓库"
+    ],
+    "description": "华为云容器镜像服务，支持镜像拉取加速与镜像仓库托管。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "container-ustc-docker",
+    "category": "container",
+    "name": "中科大 Docker Hub 镜像",
+    "org": "中国科学技术大学",
+    "url": "https://docker.mirrors.ustc.edu.cn/",
+    "tags": [
+      "Docker",
+      "公共加速"
+    ],
+    "description": "中科大提供的 Docker Hub 镜像地址（仅支持 HTTPS）。公共 Docker 加速器政策调整较频繁，如拉取失败请改用云厂商专属加速器。",
+    "note": "公共 Docker 加速器可能随时停止服务，请以实际测试为准。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "container-k8s-aliyun",
+    "category": "container",
+    "name": "Kubernetes 镜像 - 阿里云",
+    "org": "阿里云",
+    "url": "https://mirrors.aliyun.com/kubernetes/",
+    "tags": [
+      "Kubernetes",
+      "kubeadm",
+      "containerd"
+    ],
+    "description": "Kubernetes 及相关组件（kubelet、kubeadm、kubectl 的 yum/deb 仓库）的阿里云镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "container-k8s-huawei",
+    "category": "container",
+    "name": "Kubernetes 镜像 - 华为云",
+    "org": "华为云",
+    "url": "https://repo.huaweicloud.com/kubernetes/",
+    "tags": [
+      "Kubernetes",
+      "kubeadm"
+    ],
+    "description": "华为云提供的 Kubernetes 软件源镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "download-nodejs-tuna",
+    "category": "download",
+    "name": "Node.js 安装包 - 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/",
+    "tags": [
+      "Node.js",
+      "nvm",
+      "下载"
+    ],
+    "description": "Node.js 官方发布包的清华镜像，可用于 nvm 或手动下载安装。",
+    "usage": [
+      {
+        "title": "nvm 使用清华源",
+        "lang": "bash",
+        "code": "export NVM_NODEJS_ORG_MIRROR=https://mirrors.tuna.tsinghua.edu.cn/nodejs-release/\nnvm install 22"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "download-nodejs-huawei",
+    "category": "download",
+    "name": "Node.js 安装包 - 华为云",
+    "org": "华为云",
+    "url": "https://repo.huaweicloud.com/nodejs/",
+    "tags": [
+      "Node.js",
+      "下载"
+    ],
+    "description": "华为云提供的 Node.js 发布包镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "download-golang-cn",
+    "category": "download",
+    "name": "Go 安装包 - 官方中国镜像",
+    "org": "Google",
+    "url": "https://golang.google.cn/dl/",
+    "tags": [
+      "Go",
+      "下载"
+    ],
+    "description": "Go 官方为中国大陆提供的下载镜像，含各平台安装包。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "download-rustup-tuna",
+    "category": "download",
+    "name": "Rustup / Rust 工具链 - 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/rustup/",
+    "tags": [
+      "Rust",
+      "rustup",
+      "下载"
+    ],
+    "description": "Rust 工具链与 rustup 的清华镜像。",
+    "usage": [
+      {
+        "title": "安装 rustup 时指定镜像",
+        "lang": "bash",
+        "code": "export RUSTUP_DIST_SERVER=https://mirrors.tuna.tsinghua.edu.cn/rustup\nexport RUSTUP_UPDATE_ROOT=https://mirrors.tuna.tsinghua.edu.cn/rustup/rustup"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "download-electron-npmmirror",
+    "category": "download",
+    "name": "Electron 二进制包 - npmmirror",
+    "org": "CNPM",
+    "url": "https://npmmirror.com/mirrors/electron/",
+    "tags": [
+      "Electron",
+      "Node.js",
+      "下载"
+    ],
+    "description": "Electron 各版本预编译包的国内镜像，解决 npm install electron 下载慢的问题。",
+    "usage": [
+      {
+        "title": "设置环境变量",
+        "lang": "bash",
+        "code": "export ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/"
+      }
+    ],
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "download-androidsdk-tencent",
+    "category": "download",
+    "name": "Android SDK - 腾讯云源",
+    "org": "腾讯云",
+    "url": "https://mirrors.cloud.tencent.com/AndroidSDK/",
+    "tags": [
+      "Android",
+      "SDK",
+      "下载"
+    ],
+    "description": "Android SDK 命令行工具与组件的腾讯云镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "download-apache-huawei",
+    "category": "download",
+    "name": "Apache 软件 - 华为云",
+    "org": "华为云",
+    "url": "https://repo.huaweicloud.com/apache/",
+    "tags": [
+      "Apache",
+      "开源软件",
+      "下载"
+    ],
+    "description": "Apache 基金会各项目的华为云镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "download-mysql-tuna",
+    "category": "download",
+    "name": "MySQL 安装包 - 清华源",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/mysql/",
+    "tags": [
+      "MySQL",
+      "数据库",
+      "下载"
+    ],
+    "description": "MySQL 官方发行版的清华镜像。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "download-iso-tuna",
+    "category": "download",
+    "name": "Linux 发行版 ISO 下载",
+    "org": "清华大学 TUNA",
+    "url": "https://mirrors.tuna.tsinghua.edu.cn/",
+    "tags": [
+      "ISO",
+      "Linux",
+      "下载"
+    ],
+    "description": "清华镜像站提供 Ubuntu、Debian、Arch、Kali、CentOS 等发行版 ISO 的完整下载。",
+    "updatedAt": "2026-12-15"
+  }
+]
