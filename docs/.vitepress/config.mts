@@ -1,15 +1,17 @@
 import { defineConfig } from 'vitepress'
 import { categories } from '../data/categories'
 
+const base = process.env.SITE_BASE || '/'
+
 export default defineConfig({
-  base: process.env.SITE_BASE || '/',
+  base,
   lang: 'zh-CN',
   title: 'mirrorke',
   description: 'mirrorke - 国内镜像源聚合导航：系统源、语言包源、Git 镜像、容器镜像与软件下载，附使用教程',
   cleanUrls: true,
   lastUpdated: true,
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
     ['meta', { name: 'theme-color', content: '#0a0a0a' }]
   ],
   themeConfig: {
@@ -92,6 +94,6 @@ export default defineConfig({
       message: 'mirrorke · 只收录国内可用的镜像源',
       copyright: '数据请以各镜像站官方页面为准'
     },
-    socialLinks: [{ icon: 'github', link: 'https://github.com/' }]
+    socialLinks: [{ icon: 'github', link: 'https://github.com/KeKe0904/mirrorke' }]
   }
 })
