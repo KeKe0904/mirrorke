@@ -10,7 +10,7 @@ export default defineConfig({
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
-    ['meta', { name: 'theme-color', content: '#3f6ef7' }]
+    ['meta', { name: 'theme-color', content: '#0a0a0a' }]
   ],
   themeConfig: {
     nav: [

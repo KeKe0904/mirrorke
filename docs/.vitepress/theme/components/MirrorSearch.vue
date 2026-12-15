@@ -34,8 +34,14 @@ function catName(id: string) {
 <template>
   <div class="mr-search">
     <div class="mr-input-wrap">
-      <input v-model="q" class="mr-input" type="search" placeholder="搜索镜像源，例如：pypi、npm、docker、ubuntu…" />
-      <select v-model="cat" class="mr-select">
+      <span class="mr-search-icon" aria-hidden="true">
+        <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.3">
+          <circle cx="9" cy="9" r="5.5" />
+          <path d="M13.2 13.2L17 17" />
+        </svg>
+      </span>
+      <input v-model="q" class="mr-input" type="search" placeholder="搜索镜像源，例如：pypi、npm、docker、ubuntu" />
+      <select v-model="cat" class="mr-select" aria-label="分类筛选">
         <option value="all">全部分类</option>
         <option v-for="c in categories" :key="c.id" :value="c.id">{{ c.name }}</option>
       </select>
@@ -47,9 +53,14 @@ function catName(id: string) {
           <span class="mr-item-name">{{ m.name }}</span>
           <span class="mr-item-desc">{{ m.description }}</span>
         </span>
-        <span class="mr-item-cat">{{ catName(m.category) }}</span>
+        <span class="mr-item-right">
+          <span class="mr-item-cat">{{ catName(m.category) }}</span>
+          <svg class="mr-item-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" />
+          </svg>
+        </span>
       </a>
-      <p v-if="!results.length" class="mr-empty">没有匹配的镜像源，换个关键词试试</p>
+      <p v-if="!results.length" class="mr-empty">NO MATCH — 换个关键词试试</p>
       <p v-else-if="results.length > 12" class="mr-empty">仅显示前 12 条，共 {{ results.length }} 条，请缩小关键词范围</p>
     </div>
   </div>
