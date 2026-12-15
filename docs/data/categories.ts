@@ -16,7 +16,7 @@ export const categories: Category[] = [
     "id": "os",
     "name": "操作系统软件源",
     "short": "系统",
-    "description": "Ubuntu、Debian、CentOS、Arch、Alpine、Homebrew 等系统软件源的国内镜像。"
+    "description": "Ubuntu、Debian、CentOS、Arch、Alpine、Homebrew、国产系统等软件源的国内镜像。"
   },
   {
     "id": "lang",
@@ -34,12 +34,18 @@ export const categories: Category[] = [
     "id": "container",
     "name": "容器与 Kubernetes",
     "short": "容器",
-    "description": "Docker 镜像加速器、Kubernetes 镜像等国内容器镜像源。"
+    "description": "Docker 镜像加速器、Docker CE 安装源、Kubernetes 镜像等国内容器镜像源。"
   },
   {
     "id": "download",
     "name": "软件与程序下载",
     "short": "下载",
-    "description": "Node.js、Go、Rust、Electron、Android SDK、Apache、MySQL 等软件与程序的国内下载镜像。"
+    "description": "Node.js、Python、Go、Rust、Electron、Git for Windows、Android SDK、Apache、MySQL 等下载镜像。"
+  },
+  {
+    "id": "ai",
+    "name": "AI 模型与数据集",
+    "short": "AI",
+    "description": "Hugging Face、ModelScope 等 AI 模型与数据集的国内镜像与下载方式。"
   }
 ]

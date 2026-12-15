@@ -19,7 +19,7 @@ const catCount = computed(() => categories.length)
           <rect x="16.5" y="16.5" width="8" height="8" />
         </svg>
         <h3 class="mr-feature-title">按分类查找</h3>
-        <p class="mr-feature-desc">综合镜像站、系统源、语言包源、Git、容器、软件下载，六大分类集中管理。</p>
+        <p class="mr-feature-desc">综合镜像站、系统源、语言包源、Git、容器、软件下载、AI 模型，{{ catCount }} 个分类集中管理。</p>
       </div>
       <div class="mr-feature">
         <svg class="mr-feature-icon" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">

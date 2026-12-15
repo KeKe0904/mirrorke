@@ -29,6 +29,8 @@ export default defineConfig({
           { text: '包管理器换源教程', link: '/guides/package-managers' },
           { text: 'Git 镜像与 GitHub 加速', link: '/guides/git-mirror' },
           { text: 'Docker 镜像加速', link: '/guides/docker-mirror' },
+          { text: 'AI 模型与数据集下载', link: '/guides/ai-mirror' },
+          { text: '常见问题', link: '/guides/faq' },
           { text: '部署本站', link: '/guides/deploy' },
           { text: '贡献镜像源', link: '/guides/contribute' }
         ]
@@ -52,6 +54,8 @@ export default defineConfig({
             { text: '包管理器换源教程', link: '/guides/package-managers' },
             { text: 'Git 镜像与 GitHub 加速', link: '/guides/git-mirror' },
             { text: 'Docker 镜像加速', link: '/guides/docker-mirror' },
+            { text: 'AI 模型与数据集下载', link: '/guides/ai-mirror' },
+            { text: '常见问题', link: '/guides/faq' },
             { text: '部署本站', link: '/guides/deploy' },
             { text: '贡献镜像源', link: '/guides/contribute' }
           ]
